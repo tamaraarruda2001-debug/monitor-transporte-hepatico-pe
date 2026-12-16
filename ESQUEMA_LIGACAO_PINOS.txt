@@ -1,0 +1,16 @@
+ESQUEMA DE LIGACAO DE PINOS (HARDWARE / WOKWI)
+
+1. Sensor de Temperatura DS18B20:
+   - VCC (vermelho) -> 3V3 do ESP32
+   - GND (preto)    -> GND do ESP32
+   - DATA (amarelo) -> GPIO 4 do ESP32 (com resistor pull-up de 4.7k ohms entre DATA e 3V3)
+
+2. Unidade Inercial MPU-6050 (I2C):
+   - VCC -> 3V3 do ESP32
+   - GND -> GND do ESP32
+   - SDA -> GPIO 21 do ESP32
+   - SCL -> GPIO 22 do ESP32
+
+3. Sinalizacao Visual:
+   - LED Verde (anodo + resistor 220 ohms)    -> GPIO 18 do ESP32 | catodo -> GND
+   - LED Vermelho (anodo + resistor 220 ohms) -> GPIO 19 do ESP32 | catodo -> GND

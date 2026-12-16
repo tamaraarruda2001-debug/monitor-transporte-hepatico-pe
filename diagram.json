@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "author": "Prototipo Figado SUS",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ds18b20", "id": "temp", "top": -110, "left": 210, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "imu", "top": 40, "left": 210, "attrs": {} },
+    { "type": "wokwi-led", "id": "ledOk", "top": -120, "left": -150, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "ledAlert", "top": -30, "left": -150, "attrs": { "color": "red" } }
+  ],
+  "connections": [
+    [ "temp:VCC", "esp:3V3", "red", [] ],
+    [ "temp:GND", "esp:GND.1", "black", [] ],
+    [ "temp:DQ", "esp:D4", "yellow", [] ],
+    [ "imu:VCC", "esp:3V3", "red", [] ],
+    [ "imu:GND", "esp:GND.1", "black", [] ],
+    [ "imu:SDA", "esp:D21", "blue", [] ],
+    [ "imu:SCL", "esp:D22", "purple", [] ],
+    [ "ledOk:A", "esp:D18", "green", [] ],
+    [ "ledOk:C", "esp:GND.1", "black", [] ],
+    [ "ledAlert:A", "esp:D19", "red", [] ],
+    [ "ledAlert:C", "esp:GND.1", "black", [] ]
+  ]
+}

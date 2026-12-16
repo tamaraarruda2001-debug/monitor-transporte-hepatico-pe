@@ -1,0 +1,19 @@
+DECLARACAO DE AUTORIA, ESCOPO TECNICO E DESTINACAO PUBLICA
+
+Autora: Tamara Arruda
+Data de consolidacao inicial: 16 de dezembro de 2026
+Local: Recife, Pernambuco, Brasil
+
+1. Identificacao do Projeto
+Titulo Provisorio: Desenvolvimento e validacao preliminar de um prototipo de baixo custo para monitoramento termico e mecanico no transporte de enxertos hepaticos em Pernambuco.
+
+2. Descricao da Concepcao Original
+Sistema embarcado de baixo custo baseado no microcontrolador ESP32, integrado a sensor digital de temperatura (DS18B20) e unidade inercial com acelerometro/giroscopio (MPU-6050), com sinalizacao visual local (LEDs verde e vermelho) e logica de alerta calibrada para:
+- Faixa termica segura de preservacao fria estatica: 0,5 C a 4,0 C (alertando para risco de congelamento focal/biliar < 0,5 C e deriva termica/aquecimento > 4,0 C);
+- Limiar de choque mecanico / impacto: aceleracao resultante >= 2,5 g;
+- Vigilancia de tempo acumulado de isquemia fria (TIF > 8,0 h);
+- Cenarios logisticos representativos da rede estadual de Pernambuco (corredor urbano da Regiao Metropolitana do Recife, eixo rodoviario BR-232 a partir do interior, operacao aereo-terrestre via Aeroporto Internacional dos Guararapes, falhas sutis de vedacao/tampa e captacao multipla) em conformidade com a embalagem tripla da RDC Anvisa n 66/2009.
+
+3. Finalidade e Governanca de Uso Publico
+Este projeto foi concebido de forma independente pela autora com finalidade estritamente cientifica, academica e de interesse publico voltada ao fortalecimento da seguranca logistica no Sistema Unico de Saude (SUS).
+O codigo-fonte, a arquitetura de hardware e o protocolo experimental sao disponibilizados sob principios de ciencia aberta e licenciamento reciproco (GNU GPLv3 / CERN-OHL-S v2), vedando a apropriacao comercial exclusiva ou o fechamento proprietario por terceiros sem preservacao da abertura e do reconhecimento expresso da autoria original.
